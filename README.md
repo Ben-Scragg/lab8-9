@@ -1,3 +1,4 @@
 #Calculator lab project
 ## How to run it
-Coming in Week 3
+Whilst in the calculator directory, run the calculator.py file.
+	This can be done by entering: python3 calculator.py
